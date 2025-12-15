@@ -1,2 +1,2 @@
-Open in Vscoe
+Open in Vscode
 open with live Server
